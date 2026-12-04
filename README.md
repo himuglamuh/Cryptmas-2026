@@ -72,6 +72,8 @@ A matching hash verifies that fragment. It does not tell you how to solve the re
 
 ## Restoring the key
 
+Each recovered fragment contains part of the information needed to restore the original private key. Once all twelve fragments are present, the supplied helper combines them and reconstructs the key. You can reverse engineer it if you'd rather do it yourself, but the helper is provided for convenience.
+
 Once all twelve numbered `.part` files have been recovered:
 
 ```sh
