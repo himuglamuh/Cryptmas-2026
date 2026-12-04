@@ -1,0 +1,8 @@
+{
+  "prime": 2147483647,
+  "generator": 7,
+  "alice_public": 1186236702,
+  "bob_public": 1938689296,
+  "cipher_hex": "38a29f2f0107534f3d50f9ffde5c072e1959e311814dade59eed9ac318bf2a763fae8b4a6e1f5f20245be190d358065a0630f214e343ba9cedf595d4",
+  "key_derivation": "SHA256(ASCII decimal shared secret), repeat bytes as XOR key"
+}
