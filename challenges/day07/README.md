@@ -11,3 +11,5 @@ His final status update reads: "The mathematics is impeccable." Given the circum
 ## Attached note
 
 Use the symbol alphabet `ABCDEFGHIJKLMNOPQRSTUVWXYZ .,` with values 0 through 28. Arithmetic is modulo 29. A final pad space is allowed.
+
+The ciphertext is reproduced verbatim. Whitespace is part of the evidence, including at the end of a line.

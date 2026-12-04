@@ -7,7 +7,7 @@ Two stages:
 1) Recover one numbered package after solving a daily cipher:
 
     python cryptmas_solve.py recover \
-        --bins-dir cryptmas-build/public/bins \
+        --bins-dir bins \
         --answer "BIN SEVEN UNLOCKS WITH KEY COMET FROST" \
         --parts-dir parts
 
