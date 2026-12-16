@@ -112,3 +112,6 @@ Some cases are welcoming. Others were designed by people who were clearly having
 *“We have reviewed the situation and would prefer not to discuss our security budget.”*
 
 # Merry Cryptmas!
+
+> [!NOTE]
+> I've posted walkthroughs for each daily case on X: [https://x.com/HimugLamuh/status/2132506522160885835](https://x.com/HimugLamuh/status/2132506522160885835). They have spoilers, so avoid them if you want to solve the cases yourself. The walkthroughs don't, however, include the actual answers, so you'll still need to do the work to recover the fragments and restore the key.
